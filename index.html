@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fully custom dropdown</title>
+    <script src="script.js" defer></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <div id="dropdown" class="relative flex justify-center mt-4">
+        <button id="selectOption" class="bg-blue-500 py-3 px-6 rounded-xl flex items-center gap-2 font-bold text-white shadow-lg transition hover:drop-shadow-[0px_15px_25px_rgba(59,130,246,0.4)]">
+            <span id="btnText">Select an Item</span>
+            <svg id="arrowElement" class="-rotate-90 w-6 h-6 stroke-w transition duration-300" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                <path d="M6 10l6 6l6 -6h-12" />
+            </svg>
+        </button>
+
+        <ul id="dropdown-menu" class="absolute top-full left-1/2 -translate-x-1/2 mt-2 bg-white drop-shadow-[0px_15px_25px_rgba(59,130,246,0.5)] rounded-lg w-48 hidden transition duration-300 hover:bg-blue-100">
+            <li class="dropdown-item px-4 py-2 hover:bg-blue-50 cursor-pointer" data-value="option 1">Option 1</li>
+            <li class="dropdown-item px-4 py-2 hover:bg-blue-50 cursor-pointer" data-value="option 2">Option 2</li>
+            <li class="dropdown-item px-4 py-2 hover:bg-blue-50 cursor-pointer" data-value="option 3">Option 3</li>
+            <li class="dropdown-item px-4 py-2 hover:bg-blue-50 cursor-pointer" data-value="option 4">Option 4</li>
+            <li class="dropdown-item px-4 py-2 hover:bg-blue-50 cursor-pointer" data-value="option 5">Option 5</li>
+        </ul>
+    </div>
+    <p id="output"></p>
+</body>
+</html>
