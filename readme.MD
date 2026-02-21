@@ -28,7 +28,7 @@ Main goal was to practice basic UI state handling in JavaScript:
 
 ## Run it
 
-Live demo:
+Live demo: https://oliwier-dev.github.io/Fully-custom-dropdown-menu/
 
 ## Notes
 
@@ -37,4 +37,6 @@ Live demo:
 
 # Notes
 
-This is my first side project where I used no plain CSS and only tailwind.
+This is my first side project where I used no plain CSS and only Tailwind.
+
+https://roadmap.sh/projects/custom-dropdown
